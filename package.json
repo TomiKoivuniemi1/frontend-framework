@@ -1,0 +1,11 @@
+{
+  "name": "dot-js-frontend-framework",
+    "scripts": {
+        "start:example": "npx serve example", 
+        "start:example-vanilla": "npx serve example-vanilla"
+      },
+    "devDependencies": {
+      "serve": "^14.0.1"
+    }
+  }
+  

@@ -1,0 +1,240 @@
+/* base styles */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #e6f4f9;
+  color: #033e58; 
+  line-height: 1.6;
+  padding: 0;
+}
+
+/* Sticky navbar */
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #0d6e9c;
+  padding: 12px 20px;
+  z-index: 1000;
+  border-bottom: 1px solid #08577b;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+/* Button styles */
+nav button {
+  background-color: white;
+  border: 1px solid #bbb;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  color: #033e58;
+  font-weight: bold;
+}
+
+nav button:hover {
+  background-color: #cce8f4;
+}
+
+/* Spacer below navbar */
+.nav-spacer {
+  height: 64px;
+}
+
+/* Section container */
+section,
+.home-section,
+.gallery-section {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  padding-top: 84px;
+}
+
+/* Form fields */
+input[type="text"],
+input[type="number"],
+input[type="file"] {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  margin-bottom: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Labels */
+label {
+  font-weight: bold;
+  display: block;
+  margin-top: 12px;
+}
+
+/* Profile layout */
+.home-section {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  justify-content: center;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+/* Profile image */
+#profile-photo,
+#photographer-image {
+  display: block;
+  max-width: 220px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Preview text */
+#profile-name,
+#profile-age,
+#profile-location {
+  font-weight: 500;
+  color: #033e58;
+}
+
+/* Photographer bio */
+.photographer-bio {
+  margin-top: 10px;
+  font-size: 1rem;
+  color: #033e58;
+  max-width: 500px;
+}
+
+/* Gallery layout */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.gallery-image {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.download-button {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 6px 10px;
+  font-size: 0.9rem;
+  background-color: #cce8f4;
+  border: 1px solid #7fbcd2;
+  border-radius: 6px;
+  text-decoration: none;
+  color: #033e58;
+  transition: background-color 0.2s;
+}
+
+.download-button:hover {
+  background-color: #b3dcee;
+}
+
+/* Chatbox */
+#chatbox {
+  border: 1px solid #7fbcd2;
+  padding: 12px;
+  height: 300px;
+  overflow-y: auto;
+  background-color: #ffffff;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.chat-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.chat-buttons button {
+  padding: 8px 12px;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  border: 1px solid #7fbcd2;
+  background-color: #cce8f4;
+  color: #033e58;
+  transition: background-color 0.2s ease;
+}
+
+.chat-buttons button:hover {
+  background-color: #b3dcee;
+}
+
+/* Chat input */
+#userInput {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  color: #033e58;
+}
+
+#clearChat {
+  margin-top: 12px;
+  padding: 8px 12px;
+  background-color: #cce8f4;
+  border: 1px solid #7fbcd2;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  color: #033e58;
+  transition: background-color 0.2s ease;
+}
+
+#clearChat:hover {
+  background-color: #b3dcee;
+}
+
+/* Fetch Photo Section */
+.fetch-section {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+.fetch-section h2 {
+  font-size: 1.4rem;
+  margin-bottom: 16px;
+  color: #033e58;
+}
+
+.fetch-section img {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  margin-bottom: 16px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.fetch-section button {
+  padding: 10px 16px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: #0d6e9c;
+  color: white;
+  transition: background-color 0.2s ease;
+}
+
+.fetch-section button:hover {
+  background-color: #09597c;
+}
